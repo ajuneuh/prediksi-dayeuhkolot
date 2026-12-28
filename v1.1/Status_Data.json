@@ -1,8 +1,8 @@
 {
- "waktu_pembaruan_WIB": "2026-12-29 01:00",
+ "waktu_pembaruan_WIB": "2026-12-29 04:00",
  "status": "DATA LENGKAP",
  "data_terbatas": false,
- "pesan": "Data debit lengkap sampai 29 Des 2026 pukul 01.00 WIB.",
+ "pesan": "Data debit lengkap sampai 29 Des 2026 pukul 04.00 WIB.",
  "keadaan_sensor": "mengirim data",
  "dasar_perkiraan": "debit terukur dan hujan",
  "jam_debit_pengganti": {
@@ -10,7 +10,7 @@
   "72_jam": 0
  },
  "pengamatan_terakhir": {
-  "waktu_WIB": "2026-12-29 01:00",
+  "waktu_WIB": "2026-12-29 04:00",
   "umur_jam": 0.0,
   "sumber": "AWLR Dayeuhkolot, BBWS Citarum"
  },
