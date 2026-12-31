@@ -1,0 +1,18 @@
+{
+ "waktu_pembaruan_WIB": "2026-12-31 22:00",
+ "status": "DATA LENGKAP",
+ "data_terbatas": false,
+ "pesan": "Data debit lengkap sampai 31 Des 2026 pukul 22.00 WIB.",
+ "keadaan_sensor": "mengirim data",
+ "dasar_perkiraan": "debit terukur dan hujan",
+ "jam_debit_pengganti": {
+  "24_jam": 0,
+  "72_jam": 0
+ },
+ "pengamatan_terakhir": {
+  "waktu_WIB": "2026-12-31 22:00",
+  "umur_jam": 0.0,
+  "sumber": "AWLR Dayeuhkolot, BBWS Citarum"
+ },
+ "keterangan": "Status ini hanya tentang kelengkapan data debit, bukan tingkat bahaya banjir dan bukan peringatan resmi. DATA LENGKAP tidak berarti aman dari banjir. Ikuti informasi BBWS Citarum dan BPBD."
+}
