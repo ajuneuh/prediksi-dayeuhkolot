@@ -1,8 +1,8 @@
 {
- "waktu_pembaruan_WIB": "2027-01-02 10:00",
+ "waktu_pembaruan_WIB": "2027-01-02 13:00",
  "status": "DATA LENGKAP",
  "data_terbatas": false,
- "pesan": "Data debit lengkap sampai 2 Jan 2027 pukul 10.00 WIB.",
+ "pesan": "Data debit lengkap sampai 2 Jan 2027 pukul 13.00 WIB.",
  "keadaan_sensor": "mengirim data",
  "dasar_perkiraan": "debit terukur dan hujan",
  "jam_debit_pengganti": {
@@ -10,7 +10,7 @@
   "72_jam": 0
  },
  "pengamatan_terakhir": {
-  "waktu_WIB": "2027-01-02 10:00",
+  "waktu_WIB": "2027-01-02 13:00",
   "umur_jam": 0.0,
   "sumber": "AWLR Dayeuhkolot, BBWS Citarum"
  },
